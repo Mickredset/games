@@ -1,6 +1,4 @@
-CMakeLists.txt linguist-vendored
-*.cmake linguist-vendored
-*.json linguist-vendored
-*.md linguist-vendored
-*.sh linguist-vendored
-*.txt linguist-vendored
+* linguist-vendored
+
+*.asm linguist-vendored=false
+*.asm linguist-language=Assembly
